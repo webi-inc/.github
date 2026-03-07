@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+## ✉️ Contact
+[adm@webi.kr](mailto://adm@webi.kr)
+
+## 📚 Documents
+[팀 문서 및 설정 가이드](https://github.com/webi-inc/docs)
+
+
 <!--
 
 **Here are some ideas to get you started:**
